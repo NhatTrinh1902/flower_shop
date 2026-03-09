@@ -1,0 +1,217 @@
+/** HOME PAGE **/
+body {
+  /* Nền sáng, nhẹ nhàng hơn */
+  padding-top: 0;
+  padding-bottom: 40px;
+  background-color: #f7f9fc; /* Màu trắng xanh nhạt */
+}
+
+
+@media (min-width: 979px){
+    body {
+        padding-top: 60px;
+    }
+}
+
+
+/** LOGIN PAGE **/
+#login {
+    padding-top: 60px; /* Tăng padding trên một chút */
+    padding-bottom: 40px;
+}
+
+#login .form-signin {
+    max-width: 340px; /* Tăng chiều rộng tối đa */
+    padding: 25px 35px 35px; /* Tăng padding bên trong */
+    margin: 0 auto 30px;
+    background-color: #ffffff; /* Nền trắng */
+    border: 1px solid #e3e8f0; /* Đường viền mỏng, màu nhạt */
+    /* Bo góc mềm mại hơn */
+    -webkit-border-radius: 8px;
+       -moz-border-radius: 8px;
+            border-radius: 8px;
+    /* Đổ bóng nhẹ nhàng hơn */
+    -webkit-box-shadow: 0 4px 12px rgba(0,0,0,.08);
+       -moz-box-shadow: 0 4px 12px rgba(0,0,0,.08);
+            box-shadow: 0 4px 12px rgba(0,0,0,.08);
+}
+#login .form-signin .form-signin-heading {
+    margin-bottom: 20px;
+    color: #5d7496; /* Màu chữ tiêu đề */
+}
+#login .form-signin .checkbox {
+    margin-bottom: 15px;
+}
+#login .form-signin input[type="text"],
+#login .form-signin input[type="password"] {
+    font-size: 16px;
+    height: auto;
+    margin-bottom: 18px; /* Tăng khoảng cách dưới */
+    padding: 10px 12px;
+    border: 1px solid #d4dae5; /* Đường viền input nhạt */
+    border-radius: 5px; /* Bo góc input */
+}
+
+/** 2 LEVEL SUB MENU **/
+.dropdown-menu-with-subs .sub-menu {
+  left: 100%;
+  position: absolute;
+  top: 0;
+  visibility: hidden;
+  margin-top: -1px;
+  border-radius: 5px; /* Bo góc cho sub-menu */
+  box-shadow: 0 2px 5px rgba(0,0,0,.1);
+}
+
+.dropdown-menu-with-subs li:hover .sub-menu {
+  visibility: visible;
+  display: block;
+}
+
+.navbar .sub-menu:before {
+  /* Thay đổi màu để phù hợp với tông sáng */
+  border-right: 7px solid rgba(199, 206, 219, 0.5); /* Màu nhạt hơn */
+}
+.navbar .sub-menu:after {
+  /* Giữ màu trắng cho tam giác bên trong */
+  border-right: 6px solid #fff;
+}
+
+/** GLOBAL **/
+#content {
+  margin-left:0px;
+}
+.hide-sidebar, .show-sidebar {
+  cursor: pointer;
+  color: #7a8ba9; /* Màu icon/text điều hướng nhẹ nhàng */
+}
+.padd-bottom {
+  margin-bottom: 10px; /* Tăng khoảng cách nhẹ */
+}
+.breadcrumb {
+  margin: 0 0 10px;
+  padding: 10px 0px;
+  background-color: transparent;
+  color: #9aa7b9; /* Màu text breadcrumb nhẹ */
+}
+
+.block {
+  /* Đường viền nhẹ hơn, nền trắng */
+  border: 1px solid #e3e8f0;
+  background: white;
+  margin: 1.5em 0em; /* Tăng khoảng cách khối */
+  border-top: none;
+  border-radius: 8px; /* Bo góc khối */
+  box-shadow: 0 2px 4px rgba(0,0,0,.05); /* Đổ bóng nhẹ */
+}
+
+.block-content {
+  margin: 1.5em; /* Tăng margin nội dung */
+  min-height: .25em;
+}
+
+.block-header {
+  margin-bottom: 0px;
+  border-right: none;
+  border-left: none;
+  /* Bo góc nhẹ */
+  -webkit-border-radius: 8px 8px 0px 0px;
+  -moz-border-radius: 8px 8px 0px 0px;
+  border-radius: 8px 8px 0px 0px;
+  background-color: #f7f9fc; /* Nền header khối nhạt */
+  border-bottom: 1px solid #e3e8f0; /* Đường viền dưới nhạt */
+}
+.block-header div {
+  padding: 10px 15px; /* Tăng padding header */
+  font-weight: 600;
+  color: #5d7496; /* Màu chữ header khối */
+}
+
+.easyPieChart {
+  margin: 0px auto;
+}
+
+.chart-bottom-heading {
+  margin-top: 10px;
+  text-align: center;
+  color: #5d7496;
+}
+
+/** SIDE BAR **/
+.bs-docs-sidenav {
+  max-width: 240px; /* Tăng chiều rộng */
+  margin: 30px 0 0;
+  padding: 0;
+  background-color: #ffffff;
+  /* Bo góc */
+  -webkit-border-radius: 8px;
+       -moz-border-radius: 8px;
+            border-radius: 8px;
+  /* Đổ bóng nhẹ */
+  -webkit-box-shadow: 0 2px 8px rgba(0,0,0,.08);
+       -moz-box-shadow: 0 2px 8px rgba(0,0,0,.08);
+            box-shadow: 0 2px 8px rgba(0,0,0,.08);
+}
+.bs-docs-sidenav > li > a {
+  display: block;
+  width: auto; /* Để width tự điều chỉnh */
+  margin: 0 0 -1px;
+  padding: 10px 15px; /* Tăng padding */
+  border: 1px solid #e3e8f0; /* Đường viền nhạt */
+  color: #5d7496; /* Màu chữ nhẹ nhàng */
+  transition: all 0.2s ease-in-out; /* Thêm hiệu ứng chuyển đổi */
+}
+.bs-docs-sidenav > li:first-child > a {
+  -webkit-border-radius: 8px 8px 0 0;
+       -moz-border-radius: 8px 8px 0 0;
+            border-radius: 8px 8px 0 0;
+}
+.bs-docs-sidenav > li:last-child > a {
+  -webkit-border-radius: 0 0 8px 8px;
+       -moz-border-radius: 0 0 8px 8px;
+            border-radius: 0 0 8px 8px;
+}
+.bs-docs-sidenav > .active > a {
+  position: relative;
+  z-index: 2;
+  padding: 10px 15px;
+  border: 0;
+  color: #ffffff; /* Màu chữ trắng cho active */
+  background-color: #8c7ae6; /* Màu chủ đạo pastel tím */
+  text-shadow: none; /* Bỏ text-shadow tối */
+  /* Bỏ box-shadow tương phản cao */
+  -webkit-box-shadow: none;
+       -moz-box-shadow: none;
+            box-shadow: none;
+}
+/* Chevrons */
+.bs-docs-sidenav .icon-chevron-right {
+  opacity: .5; /* Giảm độ mờ */
+}
+.bs-docs-sidenav > li > a:hover {
+  background-color: #f0f4f9; /* Hiệu ứng hover nhẹ */
+  color: #5d7496;
+}
+.bs-docs-sidenav a:hover .icon-chevron-right {
+  opacity: .7; /* Hiệu ứng hover icon */
+}
+.bs-docs-sidenav .active .icon-chevron-right,
+.bs-docs-sidenav .active a:hover .icon-chevron-right {
+  opacity: 1;
+  color: #ffffff;
+}
+.bs-docs-sidenav.affix {
+  top: 80px; /* Điều chỉnh vị trí affix */
+}
+
+/* ICONS */
+.the-icons i:hover {
+  background-color: rgba(140, 122, 230, .2); /* Màu hover icon pastel */
+}
+
+
+.control-label .required {
+  color: #e84a5f; /* Màu đỏ ấm, dịu hơn */
+  font-size: 12px;
+  padding-left: 2px;
+}
